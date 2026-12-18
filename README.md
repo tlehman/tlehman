@@ -1,5 +1,6 @@
 
 # Current projects
+- [⟳ endo](https://github.com/Functorial-Inc/endo) Endo by Functorial is a specification engineering tool. Formally verify your code, focus all your attention on your spec.
 - [catpad](https://github.com/tlehman/catpad) Category theory notepad (Lean 4, TikZ diagrams, hand-draw category theory diagrams and use Lean "type tetris" together with an AI agent)
 - $\text{paper}\to\text{Lean}$ [literature-links](https://github.com/mathlib-initiative/literature-links) a standard format for annotating mappings from PDFs to Lean
 - `⣿⡿⣀ 76%` [dotbar](https://github.com/tlehman/dotbar): Braille-dot progress bar for statuslines and terminals
